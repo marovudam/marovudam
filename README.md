@@ -1,11 +1,11 @@
 ### ⭐
-- Madurova Mariia, 24 years old
-- Bachelor of Computer Science (Moscow Polytechnic University 2019-2023)
+- Madurova Mariia, 25 years old
+- Bachelor of Computer Science (Moscow Polytechnic University, 2023)
 - School21 Moscow ⭐ ALUMNI ⭐ (you can find me as Helene Hotblack, or just hotblack), wave 13
 - intra: momnisci (Mimi Omniscient)
-- Data Engineer (2023 - ...)
+- Data Engineer
 
-Currently learning Scala and DS-oriented Python. Uploading some past projects
+Currently studying for my Masters in MEPhI
 
 gmail: madurova.m.p@gmail.com
 <!--
